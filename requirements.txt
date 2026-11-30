@@ -1,7 +1,7 @@
 # Core dependencies
 streamlit==1.39.0
 streamlit-webrtc==0.47.1
-streamlit-image-coordinates==0.3.0
+streamlit-image-coordinates==0.3.1
 
 # Computer vision
 mediapipe==0.10.14
